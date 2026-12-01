@@ -437,7 +437,13 @@ public class MainActivity extends AppCompatActivity
 
 ## OUTPUT
 
-<img width="720" height="1604" alt="image" src="https://github.com/user-attachments/assets/4e34a628-4c69-4d5d-8a98-211ec19f7078" />
+### NEAR
+
+<img width="720" height="1604" alt="WhatsApp Image 2026-12-01 at 10 01 38 AM" src="https://github.com/user-attachments/assets/7ec176e6-6392-4251-82d3-d027a4181a63" />
+
+### FAR
+
+<img width="720" height="1604" alt="image" src="https://github.com/user-attachments/assets/ecf9db30-df4d-40b7-ba0a-dc3f2972c5a6" />
 
 ## RESULT
 
